@@ -17,6 +17,7 @@ html {
 
 body {
     background-color: var(--secondary-color);
+    height: 100vh;
     display: grid;
     grid-template-columns: 325px 1fr;
     grid-template-rows: 175px 1fr;
@@ -177,13 +178,16 @@ main {
     display: grid;
     grid-area: main;
     grid-template-columns: auto auto;
-    grid-template-rows: auto auto;
+    grid-template-rows: auto 1fr;
+    margin-bottom: 60px;
 }
 
 main h4 {
     font-size: 1.5rem;
     margin: 25px 0 5px 15px;
 }
+
+/* Left Side */
 
 .main-left {
     display: grid;
@@ -195,7 +199,7 @@ main h4 {
 .card {
     display: grid;
     background-color: #ffffff;
-    width: 500px;
+    width: 475px;
     border-left: 10px solid #F0B429;
     border-radius: 10px;
     padding: 20px 20px 15px 20px;
@@ -222,4 +226,77 @@ main h4 {
     width: 1.5em;
     justify-self: end;
     align-self: self-end;
+}
+
+/* Right Side */
+
+.main-right {
+    display: grid;
+    grid-template-rows: auto auto auto;
+}
+
+.news {
+    display: grid;
+    background-color: #ffffff;
+    padding: 20px 20px 20px 30px;
+    border-radius: 10px;
+    margin: 10px 15px;
+    width: 500px;
+}
+
+.news h5 {
+    font-size: 1.1rem;
+    align-self: self-end;
+}
+
+.news h5:nth-of-type(2) {
+    border-top: 1px solid #00000050;
+    padding-top: 15px;
+}
+
+.news h5:last-of-type {
+    border-top: 1px solid #00000050;
+    padding-top: 15px;
+}
+
+.news p {
+    margin: 10px 0;
+}
+
+.trends {
+    display: grid;
+    background-color: #ffffff;
+    padding: 20px 20px 20px 30px;
+    border-radius: 10px;
+    margin: 10px 15px;
+    width: 500px;
+}
+
+.trend-deck {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    margin: 10px 0;
+}
+
+.trend-deck img {
+    width: 3.5rem;
+    border-radius: 100px;
+    grid-row: 1/3;
+    align-self: center;
+}
+
+.trend-deck p {
+    margin: 2px 15px;
+}
+
+.trend-deck p:first-of-type {
+    font-size: 1.1rem;
+    align-self: self-end;
+    font-weight: 600;
+}
+
+.trend-deck p:last-of-type {
+    font-size: 1.2rem;
+    font-weight: 500;
 }
