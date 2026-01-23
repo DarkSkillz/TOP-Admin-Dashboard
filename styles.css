@@ -176,4 +176,50 @@ header svg {
 main {
     display: grid;
     grid-area: main;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+}
+
+main h4 {
+    font-size: 1.5rem;
+    margin: 25px 0 5px 15px;
+}
+
+.main-left {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 30px;
+    margin: 10px 15px;
+}
+
+.card {
+    display: grid;
+    background-color: #ffffff;
+    width: 500px;
+    border-left: 10px solid #F0B429;
+    border-radius: 10px;
+    padding: 20px 20px 15px 20px;
+}
+
+.card h5 {
+    align-self: self-start;
+    font-size: 1.2rem;
+}
+
+.card p {
+    align-self: self-start;
+    margin: 5px 0 20px 0;
+}
+
+.card-svg-container {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 25px;
+    margin-right: 20px;
+}
+
+.card svg {
+    width: 1.5em;
+    justify-self: end;
+    align-self: self-end;
 }
